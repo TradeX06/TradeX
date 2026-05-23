@@ -1,0 +1,9 @@
+# TradeX
+cd tradex-app
+git init
+git add .
+git commit -m "Initial TradeX website"
+git remote add origin https://github.com/YOUR_USERNAME/tradex.git
+git branch -M main
+git push -u origin main
+https://github.com/YOUR_USERNAME/tradex
